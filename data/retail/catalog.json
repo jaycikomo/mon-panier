@@ -3,7 +3,7 @@
   "source_url": "https://world.openfoodfacts.org",
   "license": "ODbL-1.0 pour les seules fiches Open Food Facts",
   "disclaimer": "Références observées en ligne (dont offres anciennes). Aucun stock local ni prix actuel garanti.",
-  "updated": "2026-11-22T13:22:39.330933+00:00",
+  "updated": "2026-11-29T14:17:11.491852+00:00",
   "official_reviewed": "2026-10-18",
   "priority": [
     "lidl",
@@ -11,7 +11,7 @@
     "netto"
   ],
   "official_count": 8,
-  "community_count": 33,
+  "community_count": 57,
   "stores": {
     "lidl": [
       {
@@ -53,6 +53,237 @@
         "source": "Site officiel",
         "kind": "product",
         "reviewed": "2026-10-18"
+      },
+      {
+        "name": "Sardines Huile d'Olive Vierge Extra",
+        "brand": "Parmentier",
+        "ean": "3019081238643",
+        "ingredients": [
+          "huile"
+        ],
+        "url": "https://world.openfoodfacts.org/product/3019081238643",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Beurre de cacahuètes",
+        "brand": "LIDL, Maribel",
+        "ean": "4056489620938",
+        "ingredients": [
+          "cacahuetes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489620938",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Noix de cajou non salées",
+        "brand": "Alesto",
+        "ean": "20267605",
+        "ingredients": [
+          "noix"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20267605",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Sauce Tomate concentrée cuisinée aux petits légumes",
+        "brand": "Panzani",
+        "ean": "3038359004544",
+        "ingredients": [
+          "tomate"
+        ],
+        "url": "https://world.openfoodfacts.org/product/3038359004544",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Mélange de Noix & Fruits Secs",
+        "brand": "Alesto",
+        "ean": "20815394",
+        "ingredients": [
+          "noix"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20815394",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Sauce Tomate Napolitaine",
+        "brand": "Combino",
+        "ean": "20023218",
+        "ingredients": [
+          "tomate"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20023218",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Sardines | A L'Huile D'Olive Vierge Extra",
+        "brand": "Nixe",
+        "ean": "20703622",
+        "ingredients": [
+          "huile"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20703622",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Compote pommes allégée en sucres",
+        "brand": "Freshona",
+        "ean": "4056489027768",
+        "ingredients": [
+          "pomme"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489027768",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Coleslaw, choux blanc et carottes",
+        "brand": "Saladinettes",
+        "ean": "20638757",
+        "ingredients": [
+          "carotte"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20638757",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Flocons d'avoine sans gluten",
+        "brand": "Terres Et Cereales",
+        "ean": "3421557501524",
+        "ingredients": [
+          "avoine"
+        ],
+        "url": "https://world.openfoodfacts.org/product/3421557501524",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Saumon Fumé",
+        "brand": "LIDL",
+        "ean": "4056489530268",
+        "ingredients": [
+          "saumon"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489530268",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Purée d'amandes blanches",
+        "brand": "Maribel",
+        "ean": "4056489658825",
+        "ingredients": [
+          "amandes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489658825",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Purée d'amandes complètes bio",
+        "brand": "Maribel",
+        "ean": "4056489664536",
+        "ingredients": [
+          "amandes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489664536",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Amandes de Californie décortiquées",
+        "brand": "Belbake, Navarre",
+        "ean": "20052713",
+        "ingredients": [
+          "amandes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20052713",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "arachides grillées",
+        "brand": "Alesto",
+        "ean": "4056489745563",
+        "ingredients": [
+          "cacahuetes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489745563",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Sauce Tomate Arrabbiata",
+        "brand": "Combino",
+        "ean": "4056489848509",
+        "ingredients": [
+          "tomate"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489848509",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Truite fumée de france",
+        "brand": "Ovive",
+        "ean": "3392780004871",
+        "ingredients": [
+          "truite"
+        ],
+        "url": "https://world.openfoodfacts.org/product/3392780004871",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Cacahuètes",
+        "brand": "Lidl",
+        "ean": "4335619109360",
+        "ingredients": [
+          "cacahuetes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4335619109360",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "8 palets de légumes petits pois, carottes & courgettes",
+        "brand": "Freshona",
+        "ean": "20293819",
+        "ingredients": [
+          "courgette",
+          "carotte"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20293819",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Reis Riz basmati",
+        "brand": "Golden Sun",
+        "ean": "20073763",
+        "ingredients": [
+          "riz"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20073763",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Yaourt à la grecque BIO",
+        "brand": "Envia",
+        "ean": "4056489010951",
+        "ingredients": [
+          "yaourtgrec"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489010951",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Saguaro saveur citron sans sucre",
+        "brand": "saguaro",
+        "ean": "20092870",
+        "ingredients": [
+          "citron"
+        ],
+        "url": "https://world.openfoodfacts.org/product/20092870",
+        "source": "Open Food Facts"
+      },
+      {
+        "name": "Flips Cacahuètes",
+        "brand": "Snack Day",
+        "ean": "4056489113645",
+        "ingredients": [
+          "cacahuetes"
+        ],
+        "url": "https://world.openfoodfacts.org/product/4056489113645",
+        "source": "Open Food Facts"
       }
     ],
     "aldi": [
@@ -429,6 +660,16 @@
         ],
         "url": "https://world.openfoodfacts.org/product/3250392557515",
         "source": "Open Food Facts"
+      },
+      {
+        "name": "Macarons classiques (framboise - chocolat- vanille-café-pistache -citron ) 145g",
+        "brand": "Netto",
+        "ean": "3250392946289",
+        "ingredients": [
+          "citron"
+        ],
+        "url": "https://world.openfoodfacts.org/product/3250392946289",
+        "source": "Open Food Facts"
       }
     ]
   },
@@ -452,6 +693,13 @@
           "source": "Site officiel",
           "kind": "product",
           "reviewed": "2026-10-18"
+        },
+        {
+          "name": "Reis Riz basmati",
+          "brand": "Golden Sun",
+          "ean": "20073763",
+          "url": "https://world.openfoodfacts.org/product/20073763",
+          "source": "Open Food Facts"
         }
       ],
       "aldi": [
@@ -492,6 +740,20 @@
           "source": "Site officiel",
           "kind": "product",
           "reviewed": "2026-10-18"
+        },
+        {
+          "name": "Sardines Huile d'Olive Vierge Extra",
+          "brand": "Parmentier",
+          "ean": "3019081238643",
+          "url": "https://world.openfoodfacts.org/product/3019081238643",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Sardines | A L'Huile D'Olive Vierge Extra",
+          "brand": "Nixe",
+          "ean": "20703622",
+          "url": "https://world.openfoodfacts.org/product/20703622",
+          "source": "Open Food Facts"
         }
       ],
       "aldi": [
@@ -513,63 +775,37 @@
         }
       ]
     },
-    "avoine": {
-      "aldi": [
+    "cacahuetes": {
+      "lidl": [
         {
-          "name": "GOLDEN BRIDGE Flocons d’avoine",
-          "url": "https://www.aldi.fr/fiches-produits/flocons-davoine-1869.html",
-          "source": "Site officiel",
-          "kind": "product",
-          "reviewed": "2026-10-18"
-        }
-      ]
-    },
-    "dinde": {
-      "aldi": [
-        {
-          "name": "ST-CLÉMENT Escalope de dinde",
-          "url": "https://www.aldi.fr/fiches-produits/escalope-de-dinde-5010284.html",
-          "source": "Site officiel",
-          "kind": "product",
-          "reviewed": "2026-10-18"
-        }
-      ]
-    },
-    "citron": {
-      "aldi": [
-        {
-          "name": "Bulles de fruits Pamplemousse Touche de citron",
-          "brand": "Badoit",
-          "ean": "3068320118420",
-          "url": "https://world.openfoodfacts.org/product/3068320118420",
+          "name": "Beurre de cacahuètes",
+          "brand": "LIDL, Maribel",
+          "ean": "4056489620938",
+          "url": "https://world.openfoodfacts.org/product/4056489620938",
           "source": "Open Food Facts"
         },
         {
-          "name": "Fraise Citron",
-          "brand": "Feel Free",
-          "ean": "26038360",
-          "url": "https://world.openfoodfacts.org/product/26038360",
+          "name": "arachides grillées",
+          "brand": "Alesto",
+          "ean": "4056489745563",
+          "url": "https://world.openfoodfacts.org/product/4056489745563",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Cacahuètes",
+          "brand": "Lidl",
+          "ean": "4335619109360",
+          "url": "https://world.openfoodfacts.org/product/4335619109360",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Flips Cacahuètes",
+          "brand": "Snack Day",
+          "ean": "4056489113645",
+          "url": "https://world.openfoodfacts.org/product/4056489113645",
           "source": "Open Food Facts"
         }
       ],
-      "netto": [
-        {
-          "name": "Eau avec jus citron ondine 50cl",
-          "brand": "Ondine",
-          "ean": "3250392887469",
-          "url": "https://world.openfoodfacts.org/product/3250392887469",
-          "source": "Open Food Facts"
-        },
-        {
-          "name": "YAOURT AU LAIT ENTIER POT VERRE 4X125G- saveur citron",
-          "brand": "Netto",
-          "ean": "3250391345311",
-          "url": "https://world.openfoodfacts.org/product/3250391345311",
-          "source": "Open Food Facts"
-        }
-      ]
-    },
-    "cacahuetes": {
       "aldi": [
         {
           "name": "Beurre de cacahuètes crunchy",
@@ -580,7 +816,102 @@
         }
       ]
     },
+    "noix": {
+      "lidl": [
+        {
+          "name": "Noix de cajou non salées",
+          "brand": "Alesto",
+          "ean": "20267605",
+          "url": "https://world.openfoodfacts.org/product/20267605",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Mélange de Noix & Fruits Secs",
+          "brand": "Alesto",
+          "ean": "20815394",
+          "url": "https://world.openfoodfacts.org/product/20815394",
+          "source": "Open Food Facts"
+        }
+      ],
+      "aldi": [
+        {
+          "name": "Yaourt à la grecque Noix de coco",
+          "brand": "Milsani",
+          "ean": "26047812",
+          "url": "https://world.openfoodfacts.org/product/26047812",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Cerneaux de Noix",
+          "brand": "",
+          "ean": "2006050054244",
+          "url": "https://world.openfoodfacts.org/product/2006050054244",
+          "source": "Open Food Facts"
+        }
+      ],
+      "netto": [
+        {
+          "name": "YAOURT AROMATISE 16X125G - fruits des bois, noix de coco, framboise, abricot, banane, fraise",
+          "brand": "Netto",
+          "ean": "3250392151287",
+          "url": "https://world.openfoodfacts.org/product/3250392151287",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "tomate": {
+      "lidl": [
+        {
+          "name": "Sauce Tomate concentrée cuisinée aux petits légumes",
+          "brand": "Panzani",
+          "ean": "3038359004544",
+          "url": "https://world.openfoodfacts.org/product/3038359004544",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Sauce Tomate Napolitaine",
+          "brand": "Combino",
+          "ean": "20023218",
+          "url": "https://world.openfoodfacts.org/product/20023218",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Sauce Tomate Arrabbiata",
+          "brand": "Combino",
+          "ean": "4056489848509",
+          "url": "https://world.openfoodfacts.org/product/4056489848509",
+          "source": "Open Food Facts"
+        }
+      ],
+      "aldi": [
+        {
+          "name": "Sauce tomate cuisinée aux petits légumes",
+          "brand": "Delicato",
+          "ean": "26074689",
+          "url": "https://world.openfoodfacts.org/product/26074689",
+          "source": "Open Food Facts"
+        }
+      ],
+      "netto": [
+        {
+          "name": "Pulpe de tomates BIO - 1/2",
+          "brand": "Netto",
+          "ean": "3250392557515",
+          "url": "https://world.openfoodfacts.org/product/3250392557515",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
     "pomme": {
+      "lidl": [
+        {
+          "name": "Compote pommes allégée en sucres",
+          "brand": "Freshona",
+          "ean": "4056489027768",
+          "url": "https://world.openfoodfacts.org/product/4056489027768",
+          "source": "Open Food Facts"
+        }
+      ],
       "aldi": [
         {
           "name": "Barres de céréales pomme verte",
@@ -621,7 +952,54 @@
         }
       ]
     },
+    "carotte": {
+      "lidl": [
+        {
+          "name": "Coleslaw, choux blanc et carottes",
+          "brand": "Saladinettes",
+          "ean": "20638757",
+          "url": "https://world.openfoodfacts.org/product/20638757",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "8 palets de légumes petits pois, carottes & courgettes",
+          "brand": "Freshona",
+          "ean": "20293819",
+          "url": "https://world.openfoodfacts.org/product/20293819",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "avoine": {
+      "lidl": [
+        {
+          "name": "Flocons d'avoine sans gluten",
+          "brand": "Terres Et Cereales",
+          "ean": "3421557501524",
+          "url": "https://world.openfoodfacts.org/product/3421557501524",
+          "source": "Open Food Facts"
+        }
+      ],
+      "aldi": [
+        {
+          "name": "GOLDEN BRIDGE Flocons d’avoine",
+          "url": "https://www.aldi.fr/fiches-produits/flocons-davoine-1869.html",
+          "source": "Site officiel",
+          "kind": "product",
+          "reviewed": "2026-10-18"
+        }
+      ]
+    },
     "saumon": {
+      "lidl": [
+        {
+          "name": "Saumon Fumé",
+          "brand": "LIDL",
+          "ean": "4056489530268",
+          "url": "https://world.openfoodfacts.org/product/4056489530268",
+          "source": "Open Food Facts"
+        }
+      ],
       "aldi": [
         {
           "name": "Saumon et son duo de riz sauce oseille",
@@ -648,56 +1026,30 @@
         }
       ]
     },
-    "yaourtgrec": {
-      "aldi": [
+    "amandes": {
+      "lidl": [
         {
-          "name": "Yaourt à la grecque Noix de coco",
-          "brand": "Milsani",
-          "ean": "26047812",
-          "url": "https://world.openfoodfacts.org/product/26047812",
-          "source": "Open Food Facts"
-        }
-      ]
-    },
-    "noix": {
-      "aldi": [
-        {
-          "name": "Yaourt à la grecque Noix de coco",
-          "brand": "Milsani",
-          "ean": "26047812",
-          "url": "https://world.openfoodfacts.org/product/26047812",
+          "name": "Purée d'amandes blanches",
+          "brand": "Maribel",
+          "ean": "4056489658825",
+          "url": "https://world.openfoodfacts.org/product/4056489658825",
           "source": "Open Food Facts"
         },
         {
-          "name": "Cerneaux de Noix",
-          "brand": "",
-          "ean": "2006050054244",
-          "url": "https://world.openfoodfacts.org/product/2006050054244",
+          "name": "Purée d'amandes complètes bio",
+          "brand": "Maribel",
+          "ean": "4056489664536",
+          "url": "https://world.openfoodfacts.org/product/4056489664536",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Amandes de Californie décortiquées",
+          "brand": "Belbake, Navarre",
+          "ean": "20052713",
+          "url": "https://world.openfoodfacts.org/product/20052713",
           "source": "Open Food Facts"
         }
       ],
-      "netto": [
-        {
-          "name": "YAOURT AROMATISE 16X125G - fruits des bois, noix de coco, framboise, abricot, banane, fraise",
-          "brand": "Netto",
-          "ean": "3250392151287",
-          "url": "https://world.openfoodfacts.org/product/3250392151287",
-          "source": "Open Food Facts"
-        }
-      ]
-    },
-    "poulet": {
-      "aldi": [
-        {
-          "name": "Blanc de poulet -25% de sel",
-          "brand": "Marsigny",
-          "ean": "4068262076030",
-          "url": "https://world.openfoodfacts.org/product/4068262076030",
-          "source": "Open Food Facts"
-        }
-      ]
-    },
-    "amandes": {
       "aldi": [
         {
           "name": "Boisson à l'amande",
@@ -711,6 +1063,120 @@
           "brand": "Excellence",
           "ean": "26039367",
           "url": "https://world.openfoodfacts.org/product/26039367",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "truite": {
+      "lidl": [
+        {
+          "name": "Truite fumée de france",
+          "brand": "Ovive",
+          "ean": "3392780004871",
+          "url": "https://world.openfoodfacts.org/product/3392780004871",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "courgette": {
+      "lidl": [
+        {
+          "name": "8 palets de légumes petits pois, carottes & courgettes",
+          "brand": "Freshona",
+          "ean": "20293819",
+          "url": "https://world.openfoodfacts.org/product/20293819",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "yaourtgrec": {
+      "lidl": [
+        {
+          "name": "Yaourt à la grecque BIO",
+          "brand": "Envia",
+          "ean": "4056489010951",
+          "url": "https://world.openfoodfacts.org/product/4056489010951",
+          "source": "Open Food Facts"
+        }
+      ],
+      "aldi": [
+        {
+          "name": "Yaourt à la grecque Noix de coco",
+          "brand": "Milsani",
+          "ean": "26047812",
+          "url": "https://world.openfoodfacts.org/product/26047812",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "citron": {
+      "lidl": [
+        {
+          "name": "Saguaro saveur citron sans sucre",
+          "brand": "saguaro",
+          "ean": "20092870",
+          "url": "https://world.openfoodfacts.org/product/20092870",
+          "source": "Open Food Facts"
+        }
+      ],
+      "aldi": [
+        {
+          "name": "Bulles de fruits Pamplemousse Touche de citron",
+          "brand": "Badoit",
+          "ean": "3068320118420",
+          "url": "https://world.openfoodfacts.org/product/3068320118420",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Fraise Citron",
+          "brand": "Feel Free",
+          "ean": "26038360",
+          "url": "https://world.openfoodfacts.org/product/26038360",
+          "source": "Open Food Facts"
+        }
+      ],
+      "netto": [
+        {
+          "name": "Eau avec jus citron ondine 50cl",
+          "brand": "Ondine",
+          "ean": "3250392887469",
+          "url": "https://world.openfoodfacts.org/product/3250392887469",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "YAOURT AU LAIT ENTIER POT VERRE 4X125G- saveur citron",
+          "brand": "Netto",
+          "ean": "3250391345311",
+          "url": "https://world.openfoodfacts.org/product/3250391345311",
+          "source": "Open Food Facts"
+        },
+        {
+          "name": "Macarons classiques (framboise - chocolat- vanille-café-pistache -citron ) 145g",
+          "brand": "Netto",
+          "ean": "3250392946289",
+          "url": "https://world.openfoodfacts.org/product/3250392946289",
+          "source": "Open Food Facts"
+        }
+      ]
+    },
+    "dinde": {
+      "aldi": [
+        {
+          "name": "ST-CLÉMENT Escalope de dinde",
+          "url": "https://www.aldi.fr/fiches-produits/escalope-de-dinde-5010284.html",
+          "source": "Site officiel",
+          "kind": "product",
+          "reviewed": "2026-10-18"
+        }
+      ]
+    },
+    "poulet": {
+      "aldi": [
+        {
+          "name": "Blanc de poulet -25% de sel",
+          "brand": "Marsigny",
+          "ean": "4068262076030",
+          "url": "https://world.openfoodfacts.org/product/4068262076030",
           "source": "Open Food Facts"
         }
       ]
@@ -771,26 +1237,6 @@
         }
       ]
     },
-    "tomate": {
-      "aldi": [
-        {
-          "name": "Sauce tomate cuisinée aux petits légumes",
-          "brand": "Delicato",
-          "ean": "26074689",
-          "url": "https://world.openfoodfacts.org/product/26074689",
-          "source": "Open Food Facts"
-        }
-      ],
-      "netto": [
-        {
-          "name": "Pulpe de tomates BIO - 1/2",
-          "brand": "Netto",
-          "ean": "3250392557515",
-          "url": "https://world.openfoodfacts.org/product/3250392557515",
-          "source": "Open Food Facts"
-        }
-      ]
-    },
     "avocat": {
       "aldi": [
         {
@@ -845,7 +1291,9 @@
     "avoine",
     "banane",
     "cacahuetes",
+    "carotte",
     "citron",
+    "courgette",
     "dinde",
     "epices",
     "epinards",
@@ -860,9 +1308,8 @@
     "skyr",
     "thon",
     "tomate",
+    "truite",
     "yaourtgrec"
   ],
-  "errors": [
-    "lidl: HTTP Error 503: Service Temporarily Unavailable"
-  ]
+  "errors": []
 }
